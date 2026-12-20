@@ -307,11 +307,10 @@ function calcParts(diffMs){
 
 function renderCD(){
  const now=Date.now(), local=new Date(now-18000000), y=local.getUTCFullYear(), x=Date.UTC(y,11,25,5);
- const christmas=now>=x && now<x+86400000;
  const target=now<x?x:Date.UTC(y+1,0,1,5);
- document.querySelector('#cd-label').textContent=christmas?'¡Feliz Navidad!':now<x?'Falta para Navidad':'Falta para Año Nuevo';
+ document.querySelector('#cd-label').textContent=now<x?'Falta para Navidad':'Falta para Año Nuevo';
  const {d,h,m,s}=calcParts(target-now);
- document.querySelector('#cd').innerHTML=christmas?'':renderBox(d,h,m,s);
+ document.querySelector('#cd').innerHTML=renderBox(d,h,m,s);
 }
 
 renderCD();
