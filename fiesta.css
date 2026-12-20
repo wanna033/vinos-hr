@@ -1,0 +1,45 @@
+:root{--gold:#ffda90;--gb:#ffffff22}
+html{scroll-behavior:smooth}
+body{background:#180922;text-shadow:none}
+nav{position:relative;display:flex;align-items:center;gap:3vw;background:#16071f;padding:15px 7%;font-size:14px}
+a{color:white;text-decoration:none;font-weight:600}
+a:hover{color:var(--gold)}
+.logo{margin-right:auto;font:bold italic 32px Georgia;letter-spacing:-2px;color:white}
+.logo b,em{color:var(--gold)}
+.ig,.cta{border-radius:40px;padding:11px 20px;border:1px solid #ffcfda66}
+.hero{min-height:0;height:40vw;align-items:flex-start;padding:0 7%;text-align:left;overflow:hidden}
+.art,.hero:after{position:absolute;inset:0;background:url(navidad.png) center/cover;z-index:-1}
+.hero:after{content:'';background:radial-gradient(circle,#fff 1px,transparent 2px) 0 0/123px 157px,radial-gradient(circle,#fff9 1px,transparent 2px) 0 0/215px 229px;animation:snow 18s linear infinite;opacity:.6}
+@keyframes snow{to{background-position:123px 471px,0 458px}}
+.copy strong,#cd-label{font-size:clamp(10px,1vw,16px);letter-spacing:.18em;color:var(--gold);text-transform:uppercase}
+.hero h1,h2{font:bold 6.2vw/.98 Georgia;color:#fff7ee;letter-spacing:-.052em;margin:1.3vw 0;text-shadow:none}
+.hero p{font-size:clamp(15px,1.45vw,26px)}
+.cta{display:inline-block;margin-top:2vw;background:#c71b4c;padding:1em 1.6em;font-size:clamp(14px,1.15vw,22px)}
+.cta:hover{background:#a30939;color:white}
+.clock{display:flex;align-items:center;justify-content:center;gap:4vw;background:linear-gradient(110deg,#410e39,#751538,#410e39);padding:20px 0;border-block:1px solid #ffd89155}
+.cd-box{min-width:0;background:none;border:none;border-radius:0;padding:0 1.3vw;backdrop-filter:none}
+.cd-box+.cd-box{border-left:1px solid #fff3}
+.cd-box span{font-size:26px;color:white}
+.cd-box small{color:#ffe0cd}
+.sec{text-align:center;padding:48px 5%;max-width:1240px}
+h2{font-size:clamp(36px,4vw,62px);margin:0 0 12px}
+.sec p{color:#e4cada;margin-bottom:30px}
+.grid{grid-template-columns:repeat(3,1fr)}
+.card,.card-featured{transform:none;box-shadow:none;border:1px solid #ffffff26;background:linear-gradient(135deg,#471738,#291237)}
+.card-featured{border-color:var(--gold)}
+.card .card-ph{height:38px;padding-top:14px;background:none;color:var(--gold);font-size:22px}
+.card-body h3{font-size:18px;color:white;margin-bottom:18px}
+.btn-wp{background:#087551;border-radius:30px}
+.btn-wp:hover{background:#07573c;color:white}
+summary{cursor:pointer;font-size:20px;color:var(--gold);padding:15px}
+footer{color:white}
+@media(max-width:760px){
+nav{padding:13px 4%;font-size:12px}.logo{font-size:23px}.ig{padding:7px;border:0}
+.hero{height:auto;padding:0 0 30px;text-align:center;align-items:center}
+.art{position:relative;width:100%;height:72vw;background-position:99% center;mask-image:linear-gradient(black 80%,transparent)}
+.copy{margin-top:-3vw}.hero h1{font-size:12vw;margin:10px 0 14px}.cta{margin-top:18px}
+.clock{flex-direction:column;gap:12px}.cd-box{padding:0 12px}.cd-box span{font-size:21px}
+.grid{grid-template-columns:1fr;gap:12px}.card .card-ph{display:none}.card-body{display:flex;align-items:center;justify-content:space-between;gap:8px}.card-body h3{margin:0;text-align:left;font-size:16px}.btn-wp{width:auto;white-space:nowrap}
+}
+@media(max-width:370px){nav{font-size:10px}.logo{font-size:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,.hero:after{animation:none!important;transition:none!important}}
